@@ -139,6 +139,7 @@ Here are some useful resources to help you step up your shell scripting game:
 - [Bash Guide For Beginners](https://tldp.org/LDP/Bash-Beginners-Guide/html/) -  A practical guide which tries to give real-life instead of theoretical examples.
 - [Bash Guide](https://mywiki.wooledge.org/BashGuide) - Gives examples of good practice when writing `bash` scripts. It is targeted at beginning users with no advanced knowledge.
 - [Bash Pitfalls](http://mywiki.wooledge.org/BashPitfalls) - Greg Wooledge has a great list of unpleasant surprises in `bash`.
+- [Crontab Line Checker](https://heartbell.dev/cron-job-not-running) - Paste a crontab line to see its next runs and common reasons it fails: unescaped `%`, PATH, relative paths, day fields.
 - [Google's Shell Style Guide](https://google.github.io/styleguide/shellguide.html) lists what Google's engineers consider best practices for `bash` scripts.
 - [Learning the Bash Shell](http://shop.oreilly.com/product/9780596009656.do) - It's hard to go wrong with an O'Reilly reference on anything, really.
 - [Pure Bash Bible](https://github.com/dylanaraps/pure-bash-bible) - A collection of pure `bash` alternatives to external processes.
